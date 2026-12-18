@@ -1,0 +1,17 @@
+{
+  "name": "aut-api-pagination-etl-sync",
+  "displayName": "Incremental API Extraction with Cursors, Checkpoints, and Rate Limits (Đồng bộ dữ liệu API tăng dần với phân trang Cursor, Checkpoint và Rate Limit)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-api-pagination-etl-sync",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Incremental API Extraction with Cursors, Checkpoints, and Rate Limits | Đồng bộ dữ liệu API tăng dần với phân trang Cursor, Checkpoint và Rate Limit - Xây dựng script ETL đồng bộ API",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-api-pagination-etl-sync (Đồng bộ dữ liệu API tăng dần với phân trang Cursor, Checkpoint và Rate Limit) to my current task",
+    "Validate inputs and checklist for aut-api-pagination-etl-sync"
+  ]
+}
